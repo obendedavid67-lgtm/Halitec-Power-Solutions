@@ -1,0 +1,479 @@
+section p {
+  color: rgb(12, 12, 50) !important;
+}
+
+.first-section {
+  display: grid;
+  gap: 36px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.logo-container {
+  width: min(100%, 1200px);
+  height: min(60vh, 520px);
+  margin: 0 auto;
+  background-color: rgb(245, 245, 245);
+  overflow: hidden;
+}
+
+.halitec-logo-picture {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.directors-statement {
+  width: min(760px, 100%);
+  margin: 0 auto 50px;
+  border-radius: 12px;
+  background-color: rgb(3, 30, 92);
+  padding: 20px 24px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.directors-statement p {
+  font-size: 16px;
+  color: white !important;
+}
+
+.director-statement-heading {
+  text-align: center;
+  color: white;
+  margin-bottom: 18px;
+}
+
+.director-image {
+  width: 200px;
+  height: 200px;
+  border: none;
+  border-radius: 100px;
+  object-fit: cover;
+  display: block;
+  margin-top: 12px;
+}
+
+.about-container {
+  max-width: 900px;
+  width: 100%;
+  color: rgb(12, 12, 50);
+  margin: 0 auto;
+}
+
+.about-image {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.buttons-flexbox {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 20px 0 25px;
+}
+
+.services-button,
+.contact-button,
+.primary-link,
+.secondary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: rgb(0, 13, 43);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 20px;
+  border: 1px solid rgb(0, 13, 43);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, transform 0.15s ease;
+}
+
+.primary-link,
+.secondary-link {
+  text-align: center;
+}
+
+.primary-link {
+  background-color: rgb(3, 30, 92);
+  border-color: rgb(3, 30, 92);
+  color: white;
+}
+
+.secondary-link {
+  background-color: white;
+}
+
+.services-button:hover,
+.contact-button:hover,
+.primary-link:hover,
+.secondary-link:hover {
+  background-color: rgb(0, 13, 43);
+  color: white;
+  border-color: rgb(0, 13, 43);
+  transform: translateY(-1px);
+}
+
+.services-button:active,
+.contact-button:active,
+.primary-link:active,
+.secondary-link:active {
+  transform: scale(0.97);
+}
+
+.second-section {
+  margin-top: 40px;
+}
+
+.second-section p {
+  width: min(800px, 100%);
+  margin-left: 30px;
+}
+
+.second-section h2 {
+  margin-left: 20px;
+  color: rgb(0, 0, 41);
+}
+
+.second-section h3 {
+  color: white;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 20px;
+  column-gap: 40px;
+  margin: 20px 0 20px 30px;
+}
+
+.services-bullets {
+  background-color: rgb(3, 30, 92);
+  border: 1px solid rgb(3, 30, 92);
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  padding: 18px 18px 16px 20px;
+}
+
+.services-bullets p {
+  width: 100%;
+  margin: 10px 0 0;
+  color: white !important;
+}
+
+.third-section {
+  margin: 20px;
+}
+
+.third-section h2 {
+  color: rgb(0, 0, 31);
+}
+.third-section h3 {
+  color: white;
+}
+
+.vision-container,
+.mission-container {
+  width: min(860px, 100%);
+  font-size: 18px;
+  margin: 0 auto 16px auto;
+  border: 1px solid rgb(3, 30, 92);
+  border-radius: 10px;
+  padding: 18px 20px;
+  background-color: rgb(3, 30, 92);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.vision-container p,
+.mission-container p {
+  color: white !important;
+}
+
+.vision-container h3,
+.mission-container{ 
+  color: white !important;
+}
+
+.fourth-section {
+  margin: 20px;
+}
+
+.projects-flexbox {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 20px auto 30px auto !important;
+}
+
+.projects {
+  padding: 18px 18px 20px 20px;
+  border: 1px solid rgb(3, 30, 92);
+  border-radius: 8px;
+  background-color: rgb(3, 30, 92);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.projects p {
+  width: 100%;
+  margin: 5px 0 10px 10px;
+  color: white !important;
+}
+
+.projects h3 {
+  color: white;
+}
+
+.colony-flexbox {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.individual-flexbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 1;
+  max-width: 320px;
+}
+
+.directors-image {
+  width: 350px;
+  height: 350px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: top;
+  border: none;
+  border-radius: 225px;
+}
+
+.individual-name {
+  margin: 10px 0 6px;
+  color: rgb(0, 0, 40);
+  text-align: center;
+}
+
+.individual-position {
+  text-transform: uppercase;
+  margin: 0;
+  font-size: 15px;
+  color: rgb(0, 0, 40);
+}
+
+.individual-description {
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.contact-card {
+  max-width: 900px;
+  margin: 20px auto 0;
+  padding: 26px 24px;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(3, 30, 92);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(3, 30, 92, 0.08);
+}
+
+.contact-card p {
+  max-width: 700px;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+  .logo-container {
+    width: calc(100% - 16px);
+    height: min(60vh, 520px);
+  }
+
+  .directors-statement {
+    width: min(600px, calc(100% - 24px));
+    box-sizing: border-box;
+  }
+
+  .about-container {
+    width: auto;
+    margin-right: 12px;
+  }
+
+  .about-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .second-section p {
+    width: auto;
+    max-width: 680px;
+    margin-right: 10px;
+    margin-left: 10px;
+  }
+
+  .services-container,
+  .projects-flexbox {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .services-bullets {
+    padding: 14px 16px;
+  }
+}
+
+  .services-bullets p {
+    width: auto;
+    margin-right: 10px;
+  }
+
+  .vision-container,
+  .mission-container {
+    width: min(700px, calc(100% - 24px));
+    box-sizing: border-box;
+  }
+
+  .projects-flexbox {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-left: 0;
+  }
+
+  .projects {
+    flex: 1 1 320px;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .projects p {
+    width: auto;
+  }
+
+  .colony-flexbox {
+    flex-wrap: wrap;
+    gap: 24px 16px;
+  }
+
+  .colony-flexbox > div {
+    flex: 1 1 230px;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .directors-image {
+    width: min(100%, 300px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .individual-description {
+    width: min(300px, 100%);
+  }
+
+
+@media (max-width: 600px) {
+  .logo-container {
+    width: calc(100% - 16px);
+    height: min(48vh, 360px);
+  }
+
+  .directors-statement {
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .director-image {
+    width: min(200px, 70vw);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .buttons-flexbox {
+    width: min(300px, 100%);
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: 0;
+  }
+
+  .services-container {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+  }
+
+  .services-bullets {
+    padding: 12px;
+  }
+
+  .vision-container,
+  .mission-container {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .projects-flexbox {
+    flex-direction: column;
+  }
+
+  .projects {
+    flex-basis: auto;
+  }
+
+  .colony-flexbox {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .colony-flexbox > div {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .directors-image {
+    width: min(260px, 75vw);
+  }
+}
+
+.partners-flexbox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 30px 40px 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.partners-flexbox h3{
+  text-align: center;
+  color: rgb(0, 0, 40);
+}
+
+.partners {
+  align-items: center;
+  justify-content: center;
+}
+
+.partners-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}

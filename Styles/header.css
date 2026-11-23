@@ -1,0 +1,127 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background-color: rgb(15, 23, 42);
+  color: white;
+  z-index: 5;
+}
+
+header p {
+  color: rgb(249, 249, 249) !important;
+  margin: 0;
+  transition: transform 0.15s ease-in-out;
+}
+
+header p:active {
+  transform: scale(0.9);
+}
+
+header a {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.15s, ;
+}
+
+header a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: rgb(249, 249, 249);
+  transition: width 0.3s ease-in-out;
+}
+
+
+header a:hover::after {
+  width: 100%;
+}
+
+.halitec-logo {
+  height: 75px;
+  width: 100px;
+  object-fit: contain;
+  margin: 5px 10px 10px -70px;
+}
+
+.left-section {
+  width: 115px;
+}
+
+.right-section {
+  display: flex;
+  width: 600px;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(249, 249, 249);
+  margin: 10px -80px 0 0;
+}
+
+@media (max-width: 900px) {
+  header {
+    box-sizing: border-box;
+    justify-content: space-between;
+    padding: 0 16px;
+  }
+
+  .halitec-logo {
+    width: 90px;
+    height: 68px;
+    margin: 4px 0;
+  }
+
+  .left-section {
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  .right-section {
+    width: auto;
+    flex: 1 1 0;
+    gap: 12px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    height: auto;
+    min-height: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 12px 10px;
+  }
+
+  .halitec-logo {
+    width: 82px;
+    height: 58px;
+  }
+
+  .right-section {
+    flex: 1 0 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding-bottom: 2px;
+  }
+
+  header p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .right-section {
+    gap: 8px 12px;
+  }
+
+  header p {
+    font-size: 12px;
+  }
+}
